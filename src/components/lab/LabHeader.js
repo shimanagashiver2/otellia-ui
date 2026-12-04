@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import Logo from '@/components/Logo';
 import ThemeIcon from '@/components/ThemeIcon';
 import LoginIcon from '@/components/LoginIcon';
@@ -12,6 +13,9 @@ export default function LabHeader({ isDark, onToggleDark, activeVersionName }) {
           <Logo />
         </a>
         <span className="lab-header-badge">UI DESIGN LAB</span>
+        <Link href="/" className="ctrl-btn is-xs" title="新UIシェル（Liquid Glass）へ戻る">
+          ← 新UIシェル
+        </Link>
       </div>
 
       <nav className="lab-header-nav" aria-label="サイトナビモック">
